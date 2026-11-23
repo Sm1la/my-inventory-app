@@ -32,7 +32,7 @@ const menuLabel = (tab: Tab) => tab === "Transactions" ? "Stock movements" : tab
 type Modal = { type: "item"; item?: Item; request?: SupplyRequest } | { type: "received" | "issued" | "request"; item?: Item; selections?:Record<string,string> } | { type: "delete"; item: Item } | { type: "approval"; requests: SupplyRequest[]; decision: "Approved" | "Rejected"; item?: Item } | null;
 const approverLabel = (name: string) => name === "Mila" ? "Sharmila" : name;
 
-const DEPARTMENTS = ["MD's Office", "CEO Office", "Finance", "Kayin Holdings Sdn Bhd", "Credit Control", "HR & Admin", "Investment Property", "IT Department"] as const;
+const DEPARTMENTS = ["MD's Office", "CEO Office", "Finance", "Kayin Holdings Sdn Bhd", "Credit Control", "HR & Admin", "Investment Property", "IT Department", "Project Dept"] as const;
 const money = (v: number) => new Intl.NumberFormat("en-MY", { style: "currency", currency: "MYR" }).format(v);
 const date = (v: string) => new Date(v.length === 10 ? v + "T00:00:00" : v).toLocaleDateString("en-MY", { day: "numeric", month: "short", year: "numeric" });
 const today = () => new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Kuala_Lumpur" });
